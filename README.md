@@ -21,9 +21,7 @@ project root:
 ```powershell
 python demo/server.py
 ```
-
-Open http://localhost:8080. The browser app includes an interactive map,
-disaster and travel-mode selection, shelter/route review, simulated
+ The browser app includes an interactive map,disaster and travel-mode selection, shelter/route review, simulated
 turn-by-turn guidance, step advancement, rerouting and arrival confirmation.
 
 ### Mobile app
